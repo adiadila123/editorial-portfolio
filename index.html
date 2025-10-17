@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editorial Portfolio | Professional Writing & Content Creation</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Theme Toggle -->
+<div class="theme-toggle">
+    <button class="theme-btn active" id="lightTheme" title="Light Mode">
+        <i class="fas fa-sun"></i>
+    </button>
+    <button class="theme-btn" id="darkTheme" title="Dark Mode">
+        <i class="fas fa-moon"></i>
+    </button>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="container">
+        <div class="nav-brand">
+            <a href="#home">Editorial<span>Pro</span></a>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#portfolio" class="nav-link">Portfolio</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#testimonials" class="nav-link">Testimonials</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-toggle" id="navToggle">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Elevating Words, Crafting Stories</h1>
+            <p class="hero-subtitle">Professional editorial services with a focus on clarity, precision, and compelling narrative.</p>
+            <div class="hero-btns">
+                <a href="#portfolio" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-placeholder">
+                <i class="fas fa-pen-nib"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>With over a decade of experience in editorial work, I specialize in transforming complex ideas into engaging, accessible content. My expertise spans across various industries including technology, finance, and lifestyle publications.</p>
+                <p>I believe that powerful writing has the ability to inform, inspire, and influence. My approach combines meticulous attention to detail with creative storytelling to deliver content that resonates with your audience.</p>
+                <div class="skills">
+                    <div class="skill-item">
+                        <h4>Content Strategy</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h4>Copy Editing</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h4>Creative Writing</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <h4>SEO Optimization</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="image-frame">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio" class="portfolio">
+    <div class="container">
+        <h2>My Portfolio</h2>
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="articles">Articles</button>
+            <button class="filter-btn" data-filter="copywriting">Copywriting</button>
+            <button class="filter-btn" data-filter="editing">Editing</button>
+            <button class="filter-btn" data-filter="blogs">Blogs</button>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item" data-category="articles">
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>The Future of Digital Publishing</h3>
+                        <p>An in-depth analysis of emerging trends in digital media and their impact on content consumption.</p>
+                        <div class="card-tags">
+                            <span class="tag">Article</span>
+                            <span class="tag">Technology</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="copywriting">
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Brand Campaign: Elevate Lifestyle</h3>
+                        <p>Copywriting for a comprehensive brand campaign targeting urban professionals.</p>
+                        <div class="card-tags">
+                            <span class="tag">Copywriting</span>
+                            <span class="tag">Branding</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="editing">
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-book"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Academic Journal: Economics Review</h3>
+                        <p>Developmental editing and proofreading for a quarterly academic publication.</p>
+                        <div class="card-tags">
+                            <span class="tag">Editing</span>
+                            <span class="tag">Academic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="blogs">
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sustainable Living Blog Series</h3>
+                        <p>A 12-part blog series exploring practical approaches to sustainable urban living.</p>
+                        <div class="card-tags">
+                            <span class="tag">Blog</span>
+                            <span class="tag">Lifestyle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="articles">
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Financial Markets Quarterly Report</h3>
+                        <p>Comprehensive analysis and reporting on Q3 performance across global markets.</p>
+                        <div class="card-tags">
+                            <span class="tag">Article</span>
+                            <span class="tag">Finance</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="copywriting">
+                <div class="portfolio-card">
+                    <div class="card-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tech Product Launch Campaign</h3>
+                        <p>Copy for multi-channel marketing campaign announcing a new mobile application.</p>
+                        <div class="card-tags">
+                            <span class="tag">Copywriting</span>
+                            <span class="tag">Technology</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services">
+    <div class="container">
+        <h2>My Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-edit"></i>
+                </div>
+                <h3>Copy Editing</h3>
+                <p>Polishing your content for clarity, consistency, and grammatical precision while preserving your unique voice.</p>
+                <ul class="service-features">
+                    <li>Grammar and spelling correction</li>
+                    <li>Style consistency</li>
+                    <li>Fact verification</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-pencil-alt"></i>
+                </div>
+                <h3>Content Writing</h3>
+                <p>Creating engaging, original content tailored to your audience and optimized for your goals.</p>
+                <ul class="service-features">
+                    <li>Blog posts and articles</li>
+                    <li>Website copy</li>
+                    <li>Brand storytelling</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>Proofreading</h3>
+                <p>Final review to eliminate errors and ensure your content is publication-ready.</p>
+                <ul class="service-features">
+                    <li>Error detection</li>
+                    <li>Formatting check</li>
+                    <li>Cross-reference verification</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="testimonials">
+    <div class="container">
+        <h2>Client Testimonials</h2>
+        <div class="testimonial-slider">
+            <div class="testimonial-slide active">
+                <div class="testimonial-content">
+                    <p>"Working with this editor transformed our content strategy. The quality of writing improved dramatically, and our engagement metrics saw a significant boost. Highly recommended for anyone serious about content excellence."</p>
+                    <div class="testimonial-author">
+                        <h4>Sarah Johnson</h4>
+                        <p>Marketing Director, Tech Innovations Inc.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>"The attention to detail and deep understanding of our industry made all the difference. Our whitepapers have never been more polished or persuasive. A true professional who delivers beyond expectations."</p>
+                    <div class="testimonial-author">
+                        <h4>Michael Chen</h4>
+                        <p>CEO, Financial Solutions Group</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>"As a publishing house, we work with many editors, but few have the combination of technical skill and creative insight that this professional brings. Our authors consistently request to work with them again."</p>
+                    <div class="testimonial-author">
+                        <h4>Eleanor Wright</h4>
+                        <p>Editorial Director, Prestige Publications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Get In Touch</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>Let's Discuss Your Project</h3>
+                <p>I'm currently accepting new clients for editorial projects. Reach out to discuss how we can work together to elevate your content.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@editorialpro.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>New York, NY</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#home">Editorial<span>Pro</span></a>
+                <p>Professional editorial services for discerning clients.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connect</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 EditorialPro. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
